@@ -1,0 +1,7 @@
+// data/faq.json
+[
+    { "keyword": "bail", "question": "How to get bail?", "answer": "Bail is granted by court depending on offense severity. For bailable offenses it's a right; for non-bailable, judge discretion." },
+    { "keyword": "divorce", "question": "Divorce procedure", "answer": "Divorce can be mutual or contested. Requires filing petition, counseling, and court decree." },
+    { "keyword": "cyber crime", "question": "What is cyber crime?", "answer": "Offenses involving computers: hacking, phishing, identity theft. Report to cyber cell." },
+    { "keyword": "writ", "question": "What is a writ petition?", "answer": "A formal order from High Court or Supreme Court to enforce fundamental rights." }
+]

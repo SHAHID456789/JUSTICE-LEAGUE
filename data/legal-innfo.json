@@ -1,0 +1,21 @@
+// data/legal-info.json
+{
+    "updates": [
+        { "date": "April 10, 2025", "title": "New Data Protection Act Guidelines", "summary": "Understanding user consent and penalties." },
+        { "date": "April 5, 2025", "title": "Free Legal Aid Clinics in May", "summary": "Locate your nearest center for pro bono help." }
+    ],
+    "campaigns": [
+        { "icon": "fa-gavel", "title": "Right to Information", "description": "Empower citizens with RTI tools." },
+        { "icon": "fa-hand-peace", "title": "Domestic Violence Awareness", "description": "Know protection orders and helplines." },
+        { "icon": "fa-briefcase", "title": "Labor Law Rights", "description": "Minimum wage & workplace safety." }
+    ],
+    "guidanceTopics": [
+        { "icon": "fa-file-signature", "title": "File an FIR", "description": "Step-by-step for lodging a police complaint.", "steps": ["Visit nearest police station", "Write complaint in writing", "Get signed copy of FIR"] },
+        { "icon": "fa-scale-balanced", "title": "Tenant Disputes", "description": "Rental agreement & eviction process.", "steps": ["Check rental agreement clauses", "Send legal notice", "File in small claims court"] }
+    ],
+    "resources": [
+        { "icon": "fa-book", "title": "Indian Constitution (Fundamental Rights)", "category": "constitution", "description": "Articles 14-21 explained." },
+        { "icon": "fa-handcuffs", "title": "Criminal Procedure Code", "category": "criminal", "description": "Bail, arrest, trial procedures." },
+        { "icon": "fa-handshake", "title": "Contract Act Basics", "category": "civil", "description": "Valid contracts and breach remedies." }
+    ]
+}
